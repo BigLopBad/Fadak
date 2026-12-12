@@ -1,0 +1,5 @@
+﻿model,cv_mae_billion
+Ridge,1.176958132343326
+LinearRegression,1.3020031468215687
+RandomForest,1.364602607623695
+Dummy,3.311333333333333

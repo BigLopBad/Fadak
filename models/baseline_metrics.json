@@ -1,0 +1,8 @@
+{
+    "selected_model":"Ridge",
+    "training_records":150,
+    "test_records":38,
+    "test_mae_billion":1.1167831968,
+    "test_rmse_billion":1.3973090426,
+    "test_r2":0.8272419978
+}

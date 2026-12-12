@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw and private datasets
+data/raw/
+data/processed/divar_clean.csv
+data/processed/divar_audit.csv
+data/processed/divar_review_queue.csv
+data/processed/audit_summary.json
+
+# Intermediate model outputs
+models/test_predictions.csv
+
+# Local development
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
